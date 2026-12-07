@@ -29,7 +29,7 @@ minecraft {
         data {
             workingDirectory rootProject.file('run-data')
             args '--mod', mod_id, '--all', '--output', file('src/generated/resources'),
-                    '--existing', rootProject.file('src/main/resources'), '--existing', file('src/main/resources')
+                    '--existing', rootProject.commonResources, '--existing', file('src/main/resources')
         }
     }
 }

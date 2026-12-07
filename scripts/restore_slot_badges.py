@@ -9,7 +9,7 @@ from PIL import Image, PngImagePlugin
 
 SLOT_DIR = (
     Path(__file__).resolve().parents[1]
-    / "src/main/resources/assets/guccivuitton/custom/gucci_vuitton_attachment"
+    / "common/src/main/resources/assets/guccivuitton/custom/gucci_vuitton_attachment"
     / "assets/gucci_attachments/textures/attachment/slot"
 )
 BADGE = SLOT_DIR / "a_pattern.png"

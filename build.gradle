@@ -2,13 +2,15 @@ plugins {
     id 'base'
 }
 
+ext.commonResources = file('common/src/main/resources')
+
 subprojects {
     apply plugin: 'java'
 
     group = mod_group_id
     version = mod_version
 
-    sourceSets.main.resources.srcDir rootProject.file('src/main/resources')
+    sourceSets.main.resources.srcDir rootProject.commonResources
 
     tasks.withType(JavaCompile).configureEach {
         options.encoding = 'UTF-8'
