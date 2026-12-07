@@ -345,7 +345,7 @@
 					]
 				},
 				{
-					"name": "octagon",
+					"name": "octagon2",
 					"parent": "grip_vg_1",
 					"pivot": [2.75661, -1.54045, -0.01012],
 					"rotation": [0, 0, -72.5],

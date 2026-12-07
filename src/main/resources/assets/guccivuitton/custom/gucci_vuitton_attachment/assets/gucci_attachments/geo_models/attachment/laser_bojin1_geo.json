@@ -1087,6 +1087,11 @@
 							}
 						}
 					]
+				},
+				{
+					"name": "laser_beam",
+					"parent": "hexadecagon2",
+					"pivot": [1.04688, 0.09375, -2.375]
 				}
 			]
 		}

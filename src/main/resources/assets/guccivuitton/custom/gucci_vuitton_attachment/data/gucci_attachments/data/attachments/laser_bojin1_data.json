@@ -1,0 +1,14 @@
+{
+  "weight": 0.25,
+  "inaccuracy": {
+    "addend": 0.25
+  },
+  "recoil": {
+    "pitch": {
+      "percent": -0.1
+    },
+    "yaw": {
+      "percent": -0.1
+    }
+  }
+}

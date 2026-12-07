@@ -4,6 +4,11 @@
   "model": "gucci_attachments:attachment/laser_hs507c_geo",
   // 配件默认模型使用的材质，不可为空
   "texture": "gucci_attachments:attachment/uv/laser_hs507c",
+  "adapter": "laser_adapter",
+  "laser": {
+    "default_color": "0xFF0000",
+    "can_edit": true
+  },
   "sounds": {
     "install": "tacz:attachments/attachment_general_b",
     "uninstall": "tacz:attachments/attachment_general_uninstall"
